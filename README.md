@@ -104,5 +104,5 @@ Our service costs $29.99 for basic and $1,299.00 for premium
 
 ## Author
 
-**Your Name** - MBeckyAlek
+Becky Alek
 Full Stack Developer Program
