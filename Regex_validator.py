@@ -2,9 +2,9 @@ import re
 
 # Simple regex patterns f
 EMAIL_PATTERN = r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}'
-URL_PATTERN = r'https?://[a-zA-Z0-9.-]+[a-zA-Z0-9./?=&%_-]*'
+URL_PATTERN = r'https?:\/\/[A-Za-z0-9.-]+(?:\.[A-Za-z]{2,})(?:\/[^\s]*)?'
 PHONE_PATTERN = r'(?:\+?\d{1,3}[-.\s]?)?(?:\(\d{3}\)\s?\d{3}-\d{4}|\d{3}-\d{3}-\d{4}|\d{3}\.\d{3}\.\d{4}|\d{10})'
-CURRENCY_PATTERN = r'\$\d{1,3}(?:,\d{3})*(?:\.\d{2})?'
+CURRENCY_PATTERN = r'\$\d{1,3}(,\d{3})*(\.\d{2})?'
 
 
 def find_emails(text):
